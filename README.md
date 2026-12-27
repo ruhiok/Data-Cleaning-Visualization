@@ -6,7 +6,7 @@
 
 Import CSV files, diagnose data quality, apply cleaning operations, explore patterns, and export a cleaned dataset — directly in your browser.
 
-> 🧹 **[🚀 LAUNCH THE LIVE CLEANSIGHT APPLICATION → https://ruhioki.github.io/Data-Cleaning-Visualization/](https://ruhioki.github.io/Data-Cleaning-Visualization/)**
+> 🧹 **[🚀 LAUNCH CLEANSIGHT → https://ruhioki.github.io/Data-Cleaning-Visualization/](https://ruhioki.github.io/Data-Cleaning-Visualization/)**
 >
 > 🔗 **[View repository source code](https://github.com/ruhioki/Data-Cleaning-Visualization)**
 
@@ -46,14 +46,9 @@ Import CSV files, diagnose data quality, apply cleaning operations, explore patt
 
 No package installation, build step, API key, or external JavaScript library is required.
 
-## Publish with GitHub Pages
+## GitHub Pages deployment
 
-1. Open **Settings → Pages** in this repository.
-2. Choose **GitHub Actions** as the build and deployment source.
-3. Open the **Actions** tab and confirm that the deployment workflow completes successfully.
-4. Once GitHub reports a successful deployment, use the Pages URL shown in the repository settings.
-
-> The live Pages URL is not listed here until deployment has been confirmed.
+The repository includes a [GitHub Actions deployment workflow](.github/workflows/deploy-pages.yml). The hosted application link at the top of this README is the intended entry point. To inspect the latest deployment result, open the repository's **Actions** tab and review the most recent deployment run. If the app does not load, check that GitHub Pages is enabled and configured to use **GitHub Actions** under **Settings → Pages**.
 
 ## How the workflow works
 
